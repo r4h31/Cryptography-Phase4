@@ -1,4 +1,5 @@
 # Cryptography-Phase4
+## Output:
 ```
 == T1: ruang tebakan dan waktu serangan ==
       token_urlsafe(24), 32 karakter    192.0 bit  rata-rata 3.14e+51 detik
